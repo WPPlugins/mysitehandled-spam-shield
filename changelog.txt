@@ -1,0 +1,32 @@
+== Changelog ==
+
+Earlier versions of MySiteHandled Spam Shield. The current version's entry is in readme.txt.
+
+= 0.2.5 =
+* The "checks used up" notice now shows only on the Dashboard, the Plugins screen and Settings → Spam Shield, not on every admin screen.
+
+= 0.2.4 =
+* Settings → Spam Shield and the dashboard notice: where Pro cannot be bought, they now say plainly that Pro is not available.
+* A refused upgrade says the same in its message.
+
+= 0.2.3 =
+* Settings → Spam Shield: on Pro, the plan line now says the date your plan renews, or the date it ends if you have cancelled.
+* "Manage billing or cancel" now brings you back to this settings page when you leave Stripe's billing page.
+
+= 0.2.2 =
+* Blocked messages: each card now shows the message's subject without opening "Show message".
+* Settings → Spam Shield: "What is sent, and where" now says plainly that no description of your business is sent unless MySiteHandled staff add one to your key.
+
+= 0.2.1 =
+* Settings → Spam Shield now opens with your connection status. The paragraph on what is sent and where is still on the page, under "What is sent, and where" (open until you save a key, folded away after).
+* "Get a free key" is no longer shown once a key is saved.
+* Switching between the Settings and Blocked messages tabs no longer shows the old tab's text fading out behind the new one.
+* The upgrade buttons now send this settings page's address to mysitehandled.com so Stripe can bring you back to it.
+
+= 0.2.0 =
+* A key now works on one site. If your key is in use on a different site, the Spam Shield settings page, the dashboard and the Plugins screen say so (admins only), messages are delivered as normal without being screened, and one button emails the address on your Spam Shield account a link to move the key to this site.
+* Every request to mysitehandled.com now names your site's address in an `X-MSH-Site` header. A key already in use is tied to the first site it is used from.
+
+= 0.1.0 =
+* First release: Contact Form 7 and WPForms screening, Blocked messages page, dashboard widget, Pro upgrade and billing from the settings page.
+* The plugin folder is now mysitehandled-spam-shield. If you installed the earlier msh-spam-shield zip, this copy brings across whatever the old copy had saved (a key, held messages) the first time it loads and turns the old copy off. The settings page says what came across. You can then delete the old copy. Nothing is deleted for you.
